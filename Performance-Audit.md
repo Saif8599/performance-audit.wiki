@@ -86,13 +86,23 @@ Voor deze deeltaak test ik de website van [Lumion](https://lumion.amsterdam/).
 | Lighthouse         | 71     | 96      | +25      |
 | PageSpeed Insights | 67     | 96      | +29      |
 
-**Opmerkingen:**
-- Klein verschil (4pt) op mobile door zwaardere throttling in PageSpeed
-- Identieke desktop score bevestigt goede optimalisatie
-- CrUX-data toont real-world gebruikerservaringen
 
+### Mobile
+* Lighthouse: 71
+* PageSpeed Insights: 67
 
+Mogelijke oorzaken in performance:
 
+* Zwaardere CPU/network throttling van waardoor het minder snel laad.
+* Lighthouse laadt grootste content sneller
+
+### Desktop
+Score op Lighthouse: 96
+Score PageSpeed Insights: 96
+
+Mogelijke oorzaken in performance:
+
+* Geen
 
 ## WebPageTest
 ## Bronnen

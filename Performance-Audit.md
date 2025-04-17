@@ -1,10 +1,10 @@
 ## Inhoud
 
-* [Inleiding](https://github.com/Saif8599/performance-audit/wiki/Performance-Audit#inleiding)
+* [Inleiding](https://github.com/Saif8599/performance-audit/wiki/Performance-Audit#Inleiding)
 * [Lighthouse Performance](https://github.com/Saif8599/performance-audit/wiki/Performance-Audit#Lighthouse-Performance)
-* [PageSpeed Insights](https://github.com/Saif8599/performance-audit/wiki/Performance-Audit#pagespeed-insights)
-* [WebPageTest](https://github.com/Saif8599/performance-audit/wiki/Performance-Audit#webpagetest)
-* [Bronnen](https://github.com/Saif8599/performance-audit/wiki/Performance-Audit#bronnen)
+* [PageSpeed Insights](https://github.com/Saif8599/performance-audit/wiki/Performance-Audit#PageSpeed-Insights)
+* [WebPageTest](https://github.com/Saif8599/performance-audit/wiki/Performance-Audit#WebPageTest)
+* [Bronnen](https://github.com/Saif8599/performance-audit/wiki/Performance-Audit#Bronnen)
 
 
 ## Inleiding

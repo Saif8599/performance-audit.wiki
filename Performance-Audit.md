@@ -11,6 +11,7 @@
 Voor deze deeltaak test ik de website van [Lumion](https://lumion.amsterdam/).
 
 ![image](https://github.com/user-attachments/assets/36bb628a-5792-43fc-95ce-d99e105a8535)
+![image](https://github.com/user-attachments/assets/9fb3332e-3433-4cc0-898f-7fd56aed6c54)
 
 ## Lighthouse Performance
 
@@ -75,6 +76,23 @@ Voor deze deeltaak test ik de website van [Lumion](https://lumion.amsterdam/).
 **Resultaat**
 
 ![image](https://github.com/user-attachments/assets/63093f90-1207-46ba-b97a-f1dec7f43319)
+
+**Verschillen tussen Lighthous en PageSpeed Insights**
+
+### Vergelijking
+
+| Tool               | Mobile | Desktop | Verschil |
+|--------------------|--------|---------|----------|
+| Lighthouse         | 71     | 96      | +25      |
+| PageSpeed Insights | 67     | 96      | +29      |
+
+**Opmerkingen:**
+- Klein verschil (4pt) op mobile door zwaardere throttling in PageSpeed
+- Identieke desktop score bevestigt goede optimalisatie
+- CrUX-data toont real-world gebruikerservaringen
+
+
+
 
 ## WebPageTest
 ## Bronnen

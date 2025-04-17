@@ -105,8 +105,11 @@ Mogelijke oorzaken in performance:
 * Geen
 
 ## WebPageTest
+
 ## Bronnen
 
-* [PageSpeed](https://pagespeed.web.dev/analysis/https-lumion-amsterdam/juyw9ccro3?form_factor=mobile)
+* [PageSpeed Test](https://pagespeed.web.dev/analysis/https-lumion-amsterdam/juyw9ccro3?form_factor=mobile)
 * [PageSpeed Insights Docs](https://developers.google.com/speed/docs/insights/v5/about)
-* [Crux Docs ](https://developer.chrome.com/docs/crux?hl=nl)
+* [Crux Docs ](https://developer.chrome.com/docs/crux?hl=nl)|
+* [WebPageTest](https://www.webpagetest.org/result/250417_BiDc9M_8YX/)
+* [How to read a WebPageTest Waterfall View chart](https://nooshu.com/blog/2019/10/02/how-to-read-a-wpt-waterfall-chart/)

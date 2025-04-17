@@ -97,8 +97,8 @@ Mogelijke oorzaken in performance:
 * Lighthouse laadt grootste content sneller
 
 ### Desktop
-Score op Lighthouse: 96
-Score PageSpeed Insights: 96
+* Score op Lighthouse: 96
+* Score PageSpeed Insights: 96
 
 Mogelijke oorzaken in performance:
 
@@ -107,11 +107,22 @@ Mogelijke oorzaken in performance:
 
 ## WebPageTest
 
+![image](https://github.com/user-attachments/assets/8d425f32-8c6c-481d-baa5-2dab145e4f02)
+
+De [waterfall chart](https://www.webpagetest.org/result/250417_BiDc9M_8YX/1/details/#waterfall_view_step1) toont duidelijke knooppunten bij het laden van de pagina, Denk hierbij aan:
+
+Render-blokkades: 
+* CSS- en JS-bestanden (zoals app.css en pdf.js) houden de pagina 800–900 ms tegen.
+
+Grote afbeeldingen:
+* PNG/JPEG-bestanden (bv. clock-png-27.png) nemen onnodig veel tijd in beslag (tot 885 ms).
+
+Externe bronnen:
+* Google Analytics vertraagt de pagina door met 1085ms
 
 ## Bronnen
 
 * [PageSpeed Test](https://pagespeed.web.dev/analysis/https-lumion-amsterdam/juyw9ccro3?form_factor=mobile)
 * [PageSpeed Insights Docs](https://developers.google.com/speed/docs/insights/v5/about)
-* [Crux Docs ](https://developer.chrome.com/docs/crux?hl=nl)|
-* [WebPageTest](https://www.webpagetest.org/result/250417_BiDc9M_8YX/)
+* [WebPageTest](https://www.webpagetest.org/result/250417_BiDc9M_8YX/1/details/#step1_request)
 * [How to read a WebPageTest Waterfall View chart](https://nooshu.com/blog/2019/10/02/how-to-read-a-wpt-waterfall-chart/)

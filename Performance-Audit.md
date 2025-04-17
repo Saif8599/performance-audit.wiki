@@ -8,6 +8,7 @@
 
 
 ## Inleiding
+Voor deze deeltaak test ik de website van [Lumion](https://lumion.amsterdam/)
 ## Lighthouse Performance
 ## PageSpeed Insights
 ## WebPageTest

@@ -66,5 +66,15 @@ Voor deze deeltaak test ik de website van [Lumion](https://lumion.amsterdam/).
 | Reduce unused CSS                                | 60 KiB   | Verwijder CSS-code die niet gebruikt wordt op de pagina |
 
 ## PageSpeed Insights
+### Mobile
+**Resultaat**
+
+![image](https://github.com/user-attachments/assets/944e2f3f-f473-449f-96d2-dc0be23c2212)
+
+### Desktop
+**Resultaat**
+
+![image](https://github.com/user-attachments/assets/63093f90-1207-46ba-b97a-f1dec7f43319)
+
 ## WebPageTest
 ## Bronnen

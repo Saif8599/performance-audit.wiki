@@ -102,9 +102,11 @@ Score PageSpeed Insights: 96
 
 Mogelijke oorzaken in performance:
 
-* Geen
+* Zwaardere CPU/network throttling van waardoor het minder snel laad.
+* Lighthouse laadt grootste content sneller
 
 ## WebPageTest
+
 
 ## Bronnen
 

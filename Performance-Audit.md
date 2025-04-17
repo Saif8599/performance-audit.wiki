@@ -79,6 +79,8 @@ Voor deze deeltaak test ik de website van [Lumion](https://lumion.amsterdam/).
 
 **Verschillen tussen Lighthous en PageSpeed Insights**
 
+Uit de tests blijkt dat de website op smartphones veel trager laadt dan op computers.
+
 ### Vergelijking
 
 | Tool               | Mobile | Desktop | Verschil |

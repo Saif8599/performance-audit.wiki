@@ -27,12 +27,15 @@ Voor deze deeltaak test ik de website van [Lumion](https://lumion.amsterdam/).
 ![image](https://github.com/user-attachments/assets/920d6745-eb21-4621-aa86-1c8f42ec1c9d)
 
 **Diagnostics**
-Rood :
-> Serve images in next-gen formats Potential savings of 265 KiB
-> Properly size images Potential savings of 88 KiB
-> Largest Contentful Paint element 1,280 ms
-> Reduce unused JavaScript Potential savings of 259 KiB
-> Eliminate render-blocking resources Potential savings of 120 ms
+
+| Rode   probleem                   | Besparing | Betekenis |
+|-------------------------------------|----------------------|----------|
+| Serve images in next-gen formats | 265 KiB            |     Afbeeldingsformaten zoals WebP en AVIF bieden vaak betere compressie dan PNG of JPEG, wat zorgt voor snellere downloads en minder datagebruik.     |
+| Properly size images    | 88 KiB               |   Gebruik afbeeldingen die de juiste afmetingen hebben om mobiele data te besparen en de laadtijd te verbeteren.       |
+| Largest Contentful Paint element     | 1.280 ms             |       Dit is het grootste element dat zichtbaar is als je pagina laadt   |
+| Reduce unused JavaScript    | 259 KiB              |     Schrap ongebruikte JavaScript en laad scripts pas wanneer nodig     |
+| Eliminate render-blocking resources | 120 ms               |   Sommige bestanden houden je pagina tegen om te laden       |
+
 
 Geel :
 
